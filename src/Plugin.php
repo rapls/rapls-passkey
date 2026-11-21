@@ -109,7 +109,7 @@ final class Plugin {
 		// admin settings, and password-form reCAPTCHA), so wire them before the
 		// dependency guard below.
 		( new Bypass() )->register();
-		( new Commands( new CredentialRepository() ) )->register();
+		Commands::register( new Commands( new CredentialRepository() ) );
 		( new SettingsPage() )->register();
 		( new Recaptcha() )->register();
 		// Privacy (GDPR) export/erase must work even without the WebAuthn library.

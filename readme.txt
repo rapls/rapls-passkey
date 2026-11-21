@@ -4,7 +4,7 @@ Tags: passkey, passwordless, webauthn, login, two-factor
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 0.13.81
+Stable tag: 0.13.82
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -224,6 +224,10 @@ This plugin does not use cookies for tracking. It sets only short-lived, functio
 
 == Changelog ==
 
+= 0.13.82 =
+* Fixed: `wp rapls-passkey list --user=admin`, as shown in the FAQ, always stopped with "Specify --user". WP-CLI keeps --user for itself, so the value never reached the command. The user can now be given as `wp rapls-passkey list admin`, and `--user=admin` works again.
+* Changed: `register` no longer shows up as a `wp rapls-passkey` subcommand.
+
 = 0.13.81 =
 * Fixed: since 0.13.80 a passkey sign-in on the normal login page succeeded but went back to the login page instead of the dashboard, so it looked as if nothing had happened. It goes to the dashboard (or the page you asked for) again.
 * If you use a page cache, clear it after updating. The server now also sends you to the dashboard when a page cached under 0.13.80 asks to go back to the login page.
@@ -263,6 +267,9 @@ This plugin does not use cookies for tracking. It sets only short-lived, functio
 For the change history of 0.13.74 and earlier releases, see changelog.txt.
 
 == Upgrade Notice ==
+
+= 0.13.82 =
+Fixes `wp rapls-passkey list`, which always stopped with "Specify --user".
 
 = 0.13.81 =
 Fixes 0.13.80: after a passkey sign-in on the login page you were sent back to the login page instead of the dashboard.

@@ -27,10 +27,15 @@ final class Commands {
 
 	/**
 	 * Register the command when running under WP-CLI.
+	 *
+	 * Static so WP-CLI, which turns every public instance method into a
+	 * subcommand, does not list "register" next to list/remove/stats.
+	 *
+	 * @param self $commands The command object to register.
 	 */
-	public function register(): void {
+	public static function register( self $commands ): void {
 		if ( defined( 'WP_CLI' ) && WP_CLI ) {
-			WP_CLI::add_command( 'rapls-passkey', $this );
+			WP_CLI::add_command( 'rapls-passkey', $commands );
 		}
 	}
 
@@ -39,19 +44,28 @@ final class Commands {
 	 *
 	 * ## OPTIONS
 	 *
-	 * --user=<user>
-	 * : User id, login, or email.
+	 * [<user>]
+	 * : User id, login, or email. Without it, the user given with WP-CLI's
+	 * global --user is listed.
 	 *
 	 * ## EXAMPLES
 	 *
+	 *     wp rapls-passkey list admin
 	 *     wp rapls-passkey list --user=admin
 	 *
-	 * @param array $args       Positional args (unused).
-	 * @param array $assoc_args Associative args.
+	 * @param array $args       Positional args: [ user ].
+	 * @param array $assoc_args Associative args (unused).
 	 * @return void
 	 */
 	public function list( $args, $assoc_args ): void {
-		$user = $this->resolve_user( $assoc_args['user'] ?? '' );
+		// --user is a WP-CLI global parameter: WP-CLI takes it, switches to that
+		// user and never passes it on. So the user comes as a positional
+		// argument, or else from the user --user switched to.
+		$value = (string) ( $args[0] ?? '' );
+		if ( '' === $value && get_current_user_id() > 0 ) {
+			$value = (string) get_current_user_id();
+		}
+		$user = $this->resolve_user( $value );
 
 		$rows = array();
 		foreach ( $this->repository->find_by_user( (int) $user->ID ) as $credential ) {
@@ -142,7 +156,7 @@ final class Commands {
 	private function resolve_user( string $value ) {
 		$value = trim( (string) $value );
 		if ( '' === $value ) {
-			WP_CLI::error( 'Specify --user=<id|login|email>.' );
+			WP_CLI::error( 'Specify the user: wp rapls-passkey list <id|login|email>.' );
 		}
 
 		$user = is_numeric( $value ) ? get_user_by( 'id', (int) $value ) : get_user_by( 'login', $value );

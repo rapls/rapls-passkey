@@ -4,7 +4,7 @@ Tags: passkey, passwordless, webauthn, login, two-factor
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 0.13.82
+Stable tag: 0.13.83
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -224,6 +224,10 @@ This plugin does not use cookies for tracking. It sets only short-lived, functio
 
 == Changelog ==
 
+= 0.13.83 =
+* Added: one note at the bottom of the settings screen saying when Rapls Passkey Pro's launch pricing ends. It can be closed for good, disappears by itself after that date, and is not shown on a site that has Pro.
+* Changed: links from the plugin to raplsworks.com now carry a tag saying which link was followed (the settings screen, the Plugins list). The plugin itself still sends nothing anywhere.
+
 = 0.13.82 =
 * Fixed: `wp rapls-passkey list --user=admin`, as shown in the FAQ, always stopped with "Specify --user". WP-CLI keeps --user for itself, so the value never reached the command. The user can now be given as `wp rapls-passkey list admin`, and `--user=admin` works again.
 * Changed: `register` no longer shows up as a `wp rapls-passkey` subcommand.
@@ -267,6 +271,9 @@ This plugin does not use cookies for tracking. It sets only short-lived, functio
 For the change history of 0.13.74 and earlier releases, see changelog.txt.
 
 == Upgrade Notice ==
+
+= 0.13.83 =
+Adds a closable note on the settings screen about the end of Pro's launch pricing. No change to signing in.
 
 = 0.13.82 =
 Fixes `wp rapls-passkey list`, which always stopped with "Specify --user".

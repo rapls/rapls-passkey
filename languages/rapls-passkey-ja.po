@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rapls-passkey\n"
 "Report-Msgid-Bugs-To: https://github.com/rapls/rapls-passkey/issues\n"
-"POT-Creation-Date: 2026-08-12 07:25+0000\n"
+"POT-Creation-Date: 2026-12-08 06:48+0000\n"
 "PO-Revision-Date: 2026-07-23 12:00+0900\n"
 "Last-Translator: Rapls <info@raplsworks.com>\n"
 "Language-Team: Japanese\n"
@@ -22,17 +22,17 @@ msgstr ""
 "Rapls Passkey の動作には PHP %1$s 以降が必要です。このサーバーは PHP %2$s の"
 "ため、プラグインは動作していません。サイトのほかの部分には影響ありません。"
 
-#: src/Admin/AuditExport.php:38 src/Admin/SettingsPage.php:88
+#: src/Admin/AuditExport.php:38 src/Admin/SettingsPage.php:94
 #: src/Admin/SetupWizard.php:132
 msgid "You do not have permission."
 msgstr "権限がありません。"
 
-#: src/Admin/AuditExport.php:77 src/Admin/SettingsPage.php:659
+#: src/Admin/AuditExport.php:77 src/Admin/SettingsPage.php:666
 #: src/Privacy/PersonalData.php:136
 msgid "Date/time (UTC)"
 msgstr "日時 (UTC)"
 
-#: src/Admin/AuditExport.php:78 src/Admin/SettingsPage.php:660
+#: src/Admin/AuditExport.php:78 src/Admin/SettingsPage.php:667
 #: src/Privacy/PersonalData.php:132
 msgid "Event"
 msgstr "イベント"
@@ -45,7 +45,7 @@ msgstr "ユーザー ID"
 msgid "Username"
 msgstr "ユーザー名"
 
-#: src/Admin/AuditExport.php:81 src/Admin/SettingsPage.php:662
+#: src/Admin/AuditExport.php:81 src/Admin/SettingsPage.php:669
 msgid "Details"
 msgstr "詳細"
 
@@ -63,27 +63,27 @@ msgid "User"
 msgstr "ユーザー"
 
 #: src/Admin/CredentialsPage.php:172 src/Admin/ProfileUi.php:117
-#: src/Frontend/Shortcodes.php:183 src/Privacy/PersonalData.php:102
+#: src/Frontend/Shortcodes.php:186 src/Privacy/PersonalData.php:102
 msgid "Name"
 msgstr "名前"
 
 #: src/Admin/CredentialsPage.php:173 src/Admin/ProfileUi.php:118
-#: src/Frontend/Shortcodes.php:184
+#: src/Frontend/Shortcodes.php:187
 msgid "Authenticator"
 msgstr "認証器"
 
 #: src/Admin/CredentialsPage.php:174 src/Admin/ProfileUi.php:119
-#: src/Frontend/Shortcodes.php:185 src/Privacy/PersonalData.php:106
+#: src/Frontend/Shortcodes.php:188 src/Privacy/PersonalData.php:106
 msgid "Registered"
 msgstr "登録日時"
 
 #: src/Admin/CredentialsPage.php:175 src/Admin/ProfileUi.php:120
-#: src/Frontend/Shortcodes.php:186 src/Privacy/PersonalData.php:110
+#: src/Frontend/Shortcodes.php:189 src/Privacy/PersonalData.php:110
 msgid "Last used"
 msgstr "最終使用"
 
 #: src/Admin/CredentialsPage.php:176 src/Admin/ProfileUi.php:121
-#: src/Frontend/Shortcodes.php:187
+#: src/Frontend/Shortcodes.php:190
 msgid "Status"
 msgstr "状態"
 
@@ -96,13 +96,13 @@ msgid "(deleted user)"
 msgstr "(削除されたユーザー)"
 
 #: src/Admin/CredentialsPage.php:197 src/Admin/ProfileUi.php:83
-#: src/Admin/ProfileUi.php:131 src/Frontend/Shortcodes.php:105
-#: src/Frontend/Shortcodes.php:197
+#: src/Admin/ProfileUi.php:131 src/Frontend/Shortcodes.php:108
+#: src/Frontend/Shortcodes.php:200
 msgid "(no name)"
 msgstr "(名前なし)"
 
 #: src/Admin/CredentialsPage.php:198 src/Admin/ProfileUi.php:132
-#: src/Frontend/Shortcodes.php:198
+#: src/Frontend/Shortcodes.php:201
 msgid "Unknown"
 msgstr "不明"
 
@@ -111,26 +111,26 @@ msgid "Never"
 msgstr "未使用"
 
 #: src/Admin/CredentialsPage.php:201 src/Admin/ProfileUi.php:84
-#: src/Admin/ProfileUi.php:136 src/Frontend/Shortcodes.php:108
-#: src/Frontend/Shortcodes.php:201
+#: src/Admin/ProfileUi.php:136 src/Frontend/Shortcodes.php:111
+#: src/Frontend/Shortcodes.php:204
 msgid "Active"
 msgstr "有効"
 
 #: src/Admin/CredentialsPage.php:201 src/Admin/ProfileUi.php:85
-#: src/Admin/ProfileUi.php:136 src/Frontend/Shortcodes.php:109
-#: src/Frontend/Shortcodes.php:201
+#: src/Admin/ProfileUi.php:136 src/Frontend/Shortcodes.php:112
+#: src/Frontend/Shortcodes.php:204
 msgid "Suspended"
 msgstr "一時停止中"
 
 #: src/Admin/CredentialsPage.php:205 src/Admin/ProfileUi.php:86
-#: src/Admin/ProfileUi.php:144 src/Frontend/Shortcodes.php:110
-#: src/Frontend/Shortcodes.php:204
+#: src/Admin/ProfileUi.php:144 src/Frontend/Shortcodes.php:113
+#: src/Frontend/Shortcodes.php:207
 msgid "Suspend"
 msgstr "一時停止"
 
 #: src/Admin/CredentialsPage.php:205 src/Admin/ProfileUi.php:87
-#: src/Admin/ProfileUi.php:144 src/Frontend/Shortcodes.php:111
-#: src/Frontend/Shortcodes.php:204
+#: src/Admin/ProfileUi.php:144 src/Frontend/Shortcodes.php:114
+#: src/Frontend/Shortcodes.php:207
 msgid "Resume"
 msgstr "再開"
 
@@ -139,7 +139,7 @@ msgid "Delete this passkey? This cannot be undone."
 msgstr "このパスキーを削除しますか ? この操作は元に戻せません。"
 
 #: src/Admin/CredentialsPage.php:209 src/Admin/ProfileUi.php:146
-#: src/Frontend/Shortcodes.php:205
+#: src/Frontend/Shortcodes.php:208
 msgid "Delete"
 msgstr "削除"
 
@@ -156,7 +156,7 @@ msgstr "パスキーを一時停止しました。再開するまでログイン
 msgid "The passkey was resumed."
 msgstr "パスキーを再開しました。"
 
-#: src/Admin/CredentialsPage.php:275 src/Rest/Endpoints.php:723
+#: src/Admin/CredentialsPage.php:275 src/Rest/Endpoints.php:729
 msgid "That passkey no longer exists."
 msgstr "そのパスキーは存在しません。"
 
@@ -165,12 +165,12 @@ msgstr "そのパスキーは存在しません。"
 msgid "Passkeys"
 msgstr "パスキー"
 
-#: src/Admin/CredentialsPage.php:81 src/Rest/Endpoints.php:734
-#: src/Rest/Endpoints.php:771
+#: src/Admin/CredentialsPage.php:81 src/Rest/Endpoints.php:740
+#: src/Rest/Endpoints.php:777
 msgid "You do not have permission to change this passkey."
 msgstr "このパスキーを変更する権限がありません。"
 
-#: src/Admin/DashboardWidget.php:101 src/Admin/SettingsPage.php:58
+#: src/Admin/DashboardWidget.php:101 src/Admin/SettingsPage.php:64
 msgid "Settings"
 msgstr "設定"
 
@@ -204,7 +204,27 @@ msgstr "ログイン %1$s 件 / 新規登録 %2$s 件"
 msgid "Users list"
 msgstr "ユーザー一覧"
 
-#: src/Admin/ProfileUi.php:109 src/Admin/SettingsPage.php:207
+#: src/Admin/LaunchNotice.php:171
+msgid "Dismiss this notice"
+msgstr "この通知を非表示にする"
+
+#. translators: %s: the last day of the launch pricing, as a date in the site's date format (e.g. "December 31, 2026").
+#: src/Admin/LaunchNotice.php:178
+msgid "Rapls Passkey Pro launch pricing ends on %s."
+msgstr "Rapls Passkey Pro の先行価格は%sに終了します。"
+
+#: src/Admin/LaunchNotice.php:185
+msgid ""
+"Cross-device QR sign-in, role-based passkey enforcement, recovery codes, and "
+"more."
+msgstr ""
+"別の端末からの QR ログイン、ロール別のパスキー必須化、リカバリーコードなど。"
+
+#: src/Admin/LaunchNotice.php:187
+msgid "See Pro features"
+msgstr "Pro の機能を見る"
+
+#: src/Admin/ProfileUi.php:109 src/Admin/SettingsPage.php:213
 #: src/Admin/UsersColumn.php:52 src/Integrations/WooCommerceAccount.php:89
 #: src/Integrations/WooCommerceAccount.php:104 src/Privacy/PersonalData.php:98
 msgid "Passkey"
@@ -214,15 +234,15 @@ msgstr "パスキー"
 msgid "Your registered passkeys"
 msgstr "登録済みのパスキー"
 
-#: src/Admin/ProfileUi.php:127 src/Frontend/Shortcodes.php:193
+#: src/Admin/ProfileUi.php:127 src/Frontend/Shortcodes.php:196
 msgid "No passkeys are registered."
 msgstr "登録済みのパスキーはありません。"
 
-#: src/Admin/ProfileUi.php:140 src/Frontend/Shortcodes.php:203
+#: src/Admin/ProfileUi.php:140 src/Frontend/Shortcodes.php:206
 msgid "Rename"
 msgstr "名前を変更"
 
-#: src/Admin/ProfileUi.php:157 src/Frontend/Shortcodes.php:213
+#: src/Admin/ProfileUi.php:157 src/Frontend/Shortcodes.php:216
 msgid "Register a passkey"
 msgstr "パスキーを登録"
 
@@ -263,7 +283,7 @@ msgid "Failed to register the passkey."
 msgstr "パスキーの登録に失敗しました。"
 
 #: src/Admin/ProfileUi.php:76 src/Frontend/Shortcodes.php:100
-#: src/Login/LoginForm.php:59 src/Login/UpgradePrompt.php:129
+#: src/Login/LoginForm.php:72 src/Login/UpgradePrompt.php:129
 msgid "This browser does not support passkeys."
 msgstr "このブラウザーはパスキーに対応していません。"
 
@@ -272,28 +292,28 @@ msgid "Registration was cancelled or timed out. Please try again."
 msgstr ""
 "登録がキャンセルされたか、時間切れになりました。もう一度お試しください。"
 
-#: src/Admin/ProfileUi.php:78 src/Frontend/Shortcodes.php:102
+#: src/Admin/ProfileUi.php:78 src/Frontend/Shortcodes.php:105
 #: src/Login/UpgradePrompt.php:131
 msgid "This authenticator already has a passkey registered."
 msgstr "この認証器にはすでにパスキーが登録されています。"
 
-#: src/Admin/ProfileUi.php:79 src/Frontend/Shortcodes.php:103
+#: src/Admin/ProfileUi.php:79 src/Frontend/Shortcodes.php:106
 msgid "Delete this passkey?"
 msgstr "このパスキーを削除しますか ?"
 
-#: src/Admin/ProfileUi.php:80 src/Frontend/Shortcodes.php:104
+#: src/Admin/ProfileUi.php:80 src/Frontend/Shortcodes.php:107
 msgid "Name for this passkey (optional):"
 msgstr "このパスキーの名前 (任意):"
 
-#: src/Admin/ProfileUi.php:81 src/Frontend/Shortcodes.php:106
+#: src/Admin/ProfileUi.php:81 src/Frontend/Shortcodes.php:109
 msgid "New name for this passkey:"
 msgstr "このパスキーの新しい名前:"
 
-#: src/Admin/ProfileUi.php:82 src/Frontend/Shortcodes.php:107
+#: src/Admin/ProfileUi.php:82 src/Frontend/Shortcodes.php:110
 msgid "Could not rename the passkey."
 msgstr "パスキーの名前を変更できませんでした。"
 
-#: src/Admin/ProfileUi.php:88 src/Frontend/Shortcodes.php:112
+#: src/Admin/ProfileUi.php:88 src/Frontend/Shortcodes.php:115
 msgid ""
 "Suspend this passkey? It will stop working until you resume it, but it is "
 "not deleted."
@@ -301,8 +321,8 @@ msgstr ""
 "このパスキーを一時停止しますか ? 再開するまで使えなくなりますが、削除はされま"
 "せん。"
 
-#: src/Admin/ReviewPrompt.php:151 src/Admin/SettingsPage.php:103
-#: src/Admin/SettingsPage.php:104 src/Admin/SiteHealth.php:51
+#: src/Admin/ReviewPrompt.php:151 src/Admin/SettingsPage.php:109
+#: src/Admin/SettingsPage.php:110 src/Admin/SiteHealth.php:56
 msgid "Rapls Passkey"
 msgstr "Rapls Passkey"
 
@@ -336,23 +356,23 @@ msgstr ""
 "お願いするのは一度きりです。この通知を閉じた場合も含め、どれを選んでも二度と"
 "表示されません。"
 
-#: src/Admin/SettingsPage.php:183
+#: src/Admin/SettingsPage.php:189
 msgid "Rapls Passkey Settings"
 msgstr "Rapls Passkey 設定"
 
-#: src/Admin/SettingsPage.php:184
+#: src/Admin/SettingsPage.php:190
 msgid "Setup check"
 msgstr "セットアップ確認"
 
-#: src/Admin/SettingsPage.php:190
+#: src/Admin/SettingsPage.php:196
 msgid "Settings were reset to their defaults."
 msgstr "設定を初期値に戻しました。"
 
-#: src/Admin/SettingsPage.php:210
+#: src/Admin/SettingsPage.php:216
 msgid "Per-user registration limit"
 msgstr "1ユーザーあたりの登録上限"
 
-#: src/Admin/SettingsPage.php:213
+#: src/Admin/SettingsPage.php:219
 msgid ""
 "Maximum number of passkeys a user can register. 0 means unlimited. We "
 "recommend 2 or more so passkeys can be used across multiple devices."
@@ -360,15 +380,15 @@ msgstr ""
 "ユーザーが登録できるパスキーの最大数。0は無制限です。複数端末での利用を考慮"
 "し、2以上を推奨します。"
 
-#: src/Admin/SettingsPage.php:218
+#: src/Admin/SettingsPage.php:224
 msgid "Login rate limit"
 msgstr "ログイン回数制限"
 
-#: src/Admin/SettingsPage.php:221
+#: src/Admin/SettingsPage.php:227
 msgid "Attempt limit"
 msgstr "試行回数の上限"
 
-#: src/Admin/SettingsPage.php:224
+#: src/Admin/SettingsPage.php:230
 msgid ""
 "How many failed passkey-login attempts from the same IP address are allowed "
 "within the window below before \"Too many attempts\" is shown. Successful "
@@ -378,11 +398,11 @@ msgstr ""
 "スキーログインの失敗回数です (下のロックアウト時間内)。成功したログインはカウ"
 "ントされません。0で無効になります。"
 
-#: src/Admin/SettingsPage.php:228
+#: src/Admin/SettingsPage.php:234
 msgid "Lockout time (seconds)"
 msgstr "ロックアウト時間 (秒)"
 
-#: src/Admin/SettingsPage.php:231
+#: src/Admin/SettingsPage.php:237
 msgid ""
 "The length of the counting window, and how long the lockout lasts once the "
 "attempt limit is reached (default 300 seconds = 5 minutes)."
@@ -390,21 +410,21 @@ msgstr ""
 "カウントを集計する期間であり、試行回数の上限に達した後にロックアウトが続く時"
 "間です (デフォルト300秒 = 5分)。"
 
-#: src/Admin/SettingsPage.php:236
+#: src/Admin/SettingsPage.php:242
 msgid "Session security"
 msgstr "セッションのセキュリティ"
 
-#: src/Admin/SettingsPage.php:239
+#: src/Admin/SettingsPage.php:245
 msgid "Administrator \"remember me\""
 msgstr "管理者の「ログイン状態を保存する」"
 
-#: src/Admin/SettingsPage.php:243
+#: src/Admin/SettingsPage.php:249
 msgid ""
 "Allow administrators to stay signed in (\"remember me\") after a passkey "
 "login"
 msgstr "パスキーログイン後、管理者もログイン状態を保存できるようにする"
 
-#: src/Admin/SettingsPage.php:245
+#: src/Admin/SettingsPage.php:251
 msgid ""
 "Off by default for safety: administrators never get a persistent session, so "
 "a shared or stolen device cannot keep an admin logged in. Turn this on to "
@@ -416,17 +436,17 @@ msgstr ""
 "と、管理者でも「ログイン状態を保存する」チェックボックスが有効になります。管"
 "理者以外には影響しません。"
 
-#: src/Admin/SettingsPage.php:249
+#: src/Admin/SettingsPage.php:255
 msgid "Two-factor on alternative logins"
 msgstr "代替ログインでの2要素認証"
 
-#: src/Admin/SettingsPage.php:253
+#: src/Admin/SettingsPage.php:259
 msgid ""
 "Ask for the site's two-factor code on the logins that are weaker than a "
 "passkey"
 msgstr "パスキーより弱いログイン方法では、サイトの2要素認証コードを要求する"
 
-#: src/Admin/SettingsPage.php:256
+#: src/Admin/SettingsPage.php:262
 msgid ""
 "Two-factor plugins (Wordfence Login Security, Two-Factor, ...) only enforce "
 "inside the wp-login.php password chain, which the email magic link and the "
@@ -442,7 +462,7 @@ msgstr ""
 "む) はそれ自体が2つ目の要素なので、確認画面は表示されません。実際に2要素認証"
 "を設定しているユーザーにのみ表示されます。"
 
-#: src/Admin/SettingsPage.php:260
+#: src/Admin/SettingsPage.php:266
 msgid ""
 "No supported two-factor plugin detected, so this setting currently has no "
 "effect."
@@ -450,19 +470,19 @@ msgstr ""
 "対応する2要素認証プラグインが見つからないため、この設定は現在効果がありませ"
 "ん。"
 
-#: src/Admin/SettingsPage.php:263
+#: src/Admin/SettingsPage.php:269
 msgid "Detected:"
 msgstr "検出:"
 
-#: src/Admin/SettingsPage.php:277
+#: src/Admin/SettingsPage.php:283
 msgid "Advanced (WebAuthn)"
 msgstr "詳細設定 (WebAuthn)"
 
-#: src/Admin/SettingsPage.php:280
+#: src/Admin/SettingsPage.php:286
 msgid "Timeout (seconds)"
 msgstr "タイムアウト (秒)"
 
-#: src/Admin/SettingsPage.php:283
+#: src/Admin/SettingsPage.php:289
 msgid ""
 "Timeout for the passkey registration and authentication dialogs. 0 uses the "
 "browser default (typically around 60 seconds)."
@@ -470,23 +490,23 @@ msgstr ""
 "パスキーの登録・認証ダイアログのタイムアウト。0はブラウザー既定 (通常60秒程"
 "度) を使用します。"
 
-#: src/Admin/SettingsPage.php:287
+#: src/Admin/SettingsPage.php:293
 msgid "User verification"
 msgstr "ユーザー検証"
 
-#: src/Admin/SettingsPage.php:290
+#: src/Admin/SettingsPage.php:296
 msgid "Preferred"
 msgstr "推奨 (preferred)"
 
-#: src/Admin/SettingsPage.php:291
+#: src/Admin/SettingsPage.php:297
 msgid "Required"
 msgstr "必須 (required)"
 
-#: src/Admin/SettingsPage.php:292
+#: src/Admin/SettingsPage.php:298
 msgid "Discouraged"
 msgstr "不要 (discouraged)"
 
-#: src/Admin/SettingsPage.php:294
+#: src/Admin/SettingsPage.php:300
 msgid ""
 "How strongly to require identity verification via biometrics or PIN. "
 "Required may reject authenticators that do not support it; leaving this at "
@@ -495,23 +515,23 @@ msgstr ""
 "生体認証や PIN による本人確認をどの程度求めるか。「必須」は対応していない認証"
 "器を弾く可能性があります。通常は「推奨」のままを推奨します。"
 
-#: src/Admin/SettingsPage.php:298
+#: src/Admin/SettingsPage.php:304
 msgid "Authenticator type"
 msgstr "認証器の種類"
 
-#: src/Admin/SettingsPage.php:301
+#: src/Admin/SettingsPage.php:307
 msgid "No preference (allow all)"
 msgstr "指定なし (すべて許可)"
 
-#: src/Admin/SettingsPage.php:302
+#: src/Admin/SettingsPage.php:308
 msgid "Platform only (Touch ID / Windows Hello, etc.)"
 msgstr "内蔵のみ (Touch ID / Windows Hello など)"
 
-#: src/Admin/SettingsPage.php:303
+#: src/Admin/SettingsPage.php:309
 msgid "Cross-platform only (security key / another device)"
 msgstr "外付けのみ (セキュリティキー / 別端末)"
 
-#: src/Admin/SettingsPage.php:305
+#: src/Admin/SettingsPage.php:311
 msgid ""
 "Which authenticator type to allow at registration (applies at registration "
 "only). No preference is usually recommended."
@@ -519,23 +539,23 @@ msgstr ""
 "新規登録時に許可する認証器の種類 (登録時のみ適用)。通常は「指定なし」を推奨し"
 "ます。"
 
-#: src/Admin/SettingsPage.php:309
+#: src/Admin/SettingsPage.php:315
 msgid "UI hints"
 msgstr "UI ヒント"
 
-#: src/Admin/SettingsPage.php:314
+#: src/Admin/SettingsPage.php:320
 msgid "Passkey on this device (client-device)"
 msgstr "この端末のパスキー (client-device)"
 
-#: src/Admin/SettingsPage.php:315
+#: src/Admin/SettingsPage.php:321
 msgid "Another device / QR (hybrid)"
 msgstr "別の端末 / QR (hybrid)"
 
-#: src/Admin/SettingsPage.php:316
+#: src/Admin/SettingsPage.php:322
 msgid "Security key (security-key)"
 msgstr "セキュリティキー (security-key)"
 
-#: src/Admin/SettingsPage.php:325
+#: src/Admin/SettingsPage.php:331
 msgid ""
 "Give supported browsers hints about which sign-in methods to suggest first "
 "(order is respected). No hints are sent if none are selected."
@@ -543,11 +563,11 @@ msgstr ""
 "対応ブラウザーに対し、優先して案内する認証方法のヒントを与えます (順序も尊重"
 "されます)。未選択ならヒントなし。"
 
-#: src/Admin/SettingsPage.php:330
+#: src/Admin/SettingsPage.php:336
 msgid "reCAPTCHA v3 (password login protection)"
 msgstr "reCAPTCHA v3 (パスワードログイン保護)"
 
-#: src/Admin/SettingsPage.php:331
+#: src/Admin/SettingsPage.php:337
 msgid ""
 "Protect password logins with Google reCAPTCHA v3. It does not apply to "
 "passkey logins (brute force does not work against them). Enter your site key "
@@ -557,41 +577,41 @@ msgstr ""
 "インには適用されません (総当たり攻撃が成立しないため)。サイトキーとシークレッ"
 "トを入力し、有効化してください。"
 
-#: src/Admin/SettingsPage.php:334
+#: src/Admin/SettingsPage.php:340
 msgid "Enable"
 msgstr "有効化"
 
-#: src/Admin/SettingsPage.php:338
+#: src/Admin/SettingsPage.php:344
 msgid "Enable reCAPTCHA"
 msgstr "Google reCAPTCHA を有効にする"
 
-#: src/Admin/SettingsPage.php:343
+#: src/Admin/SettingsPage.php:349
 msgid "Site key"
 msgstr "サイトキー"
 
-#: src/Admin/SettingsPage.php:347
+#: src/Admin/SettingsPage.php:353
 msgid "Secret key"
 msgstr "シークレットキー"
 
-#: src/Admin/SettingsPage.php:351
+#: src/Admin/SettingsPage.php:357
 msgid "Score threshold"
 msgstr "スコアしきい値"
 
-#: src/Admin/SettingsPage.php:354
+#: src/Admin/SettingsPage.php:360
 msgid "0.0 to 1.0. Scores below this are rejected (default 0.5)."
 msgstr "0.0〜1.0。これ未満のスコアは拒否します (既定0.5)。"
 
-#: src/Admin/SettingsPage.php:358
+#: src/Admin/SettingsPage.php:364
 msgid "If Google is unreachable"
 msgstr "Google に接続できない場合"
 
-#: src/Admin/SettingsPage.php:362
+#: src/Admin/SettingsPage.php:368
 msgid "Allow the password login when reCAPTCHA cannot be verified (fail open)"
 msgstr ""
 "Google reCAPTCHA を検証できないときにパスワードログインを許可する (フェイル"
 "オープン)"
 
-#: src/Admin/SettingsPage.php:364
+#: src/Admin/SettingsPage.php:370
 msgid ""
 "On by default (availability): a Google outage will not lock everyone out. "
 "Turn it off to fail closed (reject password logins that cannot be scored) — "
@@ -602,11 +622,11 @@ msgstr ""
 "否) になります。パスキーログインは reCAPTCHA を使わないため、どちらの設定でも"
 "利用可能です。"
 
-#: src/Admin/SettingsPage.php:369
+#: src/Admin/SettingsPage.php:375
 msgid "Security notification emails"
 msgstr "セキュリティ通知メール"
 
-#: src/Admin/SettingsPage.php:370
+#: src/Admin/SettingsPage.php:376
 msgid ""
 "Email the affected user about passkey registration and removal, and about "
 "passkey sign-ins from a new device. Helps detect account takeover early."
@@ -614,23 +634,23 @@ msgstr ""
 "パスキーの登録・削除、および新しい端末からのパスキーサインインを、対象ユー"
 "ザー本人のメールアドレスに通知します。乗っ取りの早期発見に役立ちます。"
 
-#: src/Admin/SettingsPage.php:373
+#: src/Admin/SettingsPage.php:379
 msgid "Send"
 msgstr "送信"
 
-#: src/Admin/SettingsPage.php:377
+#: src/Admin/SettingsPage.php:383
 msgid "Send security notification emails"
 msgstr "セキュリティ通知メールを送信する"
 
-#: src/Admin/SettingsPage.php:383
+#: src/Admin/SettingsPage.php:389
 msgid "Passkey enrolment prompt"
 msgstr "パスキー登録のうながし"
 
-#: src/Admin/SettingsPage.php:386
+#: src/Admin/SettingsPage.php:392
 msgid "After login"
 msgstr "ログイン後の表示"
 
-#: src/Admin/SettingsPage.php:390
+#: src/Admin/SettingsPage.php:396
 msgid ""
 "Right after a password login, suggest creating a passkey on the spot (only "
 "for users without a passkey)"
@@ -638,27 +658,27 @@ msgstr ""
 "パスワードでログインした直後に、パスキーの作成をその場でおすすめする (パス"
 "キー未登録のユーザーのみ)"
 
-#: src/Admin/SettingsPage.php:396
+#: src/Admin/SettingsPage.php:402
 msgid "Audit log"
 msgstr "監査ログ"
 
-#: src/Admin/SettingsPage.php:399
+#: src/Admin/SettingsPage.php:405
 msgid "Logging"
 msgstr "記録"
 
-#: src/Admin/SettingsPage.php:403
+#: src/Admin/SettingsPage.php:409
 msgid "Record events such as registration, login, and removal"
 msgstr "登録・ログイン・削除などのイベントを記録する"
 
-#: src/Admin/SettingsPage.php:409
+#: src/Admin/SettingsPage.php:415
 msgid "REST API"
 msgstr "REST API"
 
-#: src/Admin/SettingsPage.php:412
+#: src/Admin/SettingsPage.php:418
 msgid "Passkey login when REST is restricted"
 msgstr "REST API が制限されている場合のパスキーログイン"
 
-#: src/Admin/SettingsPage.php:416
+#: src/Admin/SettingsPage.php:422
 msgid ""
 "Allow the anonymous passkey-login endpoints when a security plugin restricts "
 "the REST API to logged-in users"
@@ -666,7 +686,7 @@ msgstr ""
 "セキュリティプラグインが REST API をログイン済みユーザーに限定している場合"
 "に、匿名のパスキーログイン用エンドポイントを許可します"
 
-#: src/Admin/SettingsPage.php:418
+#: src/Admin/SettingsPage.php:424
 msgid ""
 "Off by default. Only turn this on if a security plugin locks the REST API to "
 "logged-in users and passkey sign-in has stopped working. When on, the plugin "
@@ -680,25 +700,25 @@ msgstr ""
 "(HTTP 401) による制限に対してのみ再開します。ファイアウォール・IP ブロック・"
 "メンテナンスページ (HTTP 403) を上書きすることはありません。"
 
-#: src/Admin/SettingsPage.php:431
+#: src/Admin/SettingsPage.php:437
 msgid ""
 "Reset all Rapls Passkey settings to their defaults? This cannot be undone."
 msgstr ""
 "Rapls Passkey のすべての設定を初期値に戻しますか ? この操作は元に戻せません。"
 
-#: src/Admin/SettingsPage.php:434
+#: src/Admin/SettingsPage.php:440
 msgid "Reset to defaults"
 msgstr "初期設定に戻す"
 
-#: src/Admin/SettingsPage.php:435
+#: src/Admin/SettingsPage.php:441
 msgid "Restore every setting on this page to its default value."
 msgstr "このページのすべての設定を初期値に戻します。"
 
-#: src/Admin/SettingsPage.php:478
+#: src/Admin/SettingsPage.php:485
 msgid "Sign in from another device"
 msgstr "別の端末からログイン"
 
-#: src/Admin/SettingsPage.php:479
+#: src/Admin/SettingsPage.php:486
 msgid ""
 "Approve a login on your computer from your phone — a QR code plus a four-"
 "digit confirmation code, so a relayed code cannot be used elsewhere."
@@ -706,11 +726,11 @@ msgstr ""
 "パソコンのログインをスマートフォンから承認します。QR コードと4桁の確認コード"
 "を組み合わせるため、中継されたコードを別の場所で使うことはできません。"
 
-#: src/Admin/SettingsPage.php:482
+#: src/Admin/SettingsPage.php:489
 msgid "A way back in that is not a password"
 msgstr "パスワードに頼らない復旧手段"
 
-#: src/Admin/SettingsPage.php:483
+#: src/Admin/SettingsPage.php:490
 msgid ""
 "One-time recovery codes and email magic-link sign-in, for the day a phone is "
 "lost or replaced."
@@ -718,11 +738,11 @@ msgstr ""
 "使い捨てのリカバリーコードと、メールのログインリンク。端末を失くした日、買い"
 "替えた日のためのものです。"
 
-#: src/Admin/SettingsPage.php:486
+#: src/Admin/SettingsPage.php:493
 msgid "Roll out by role, at your pace"
 msgstr "ロール別に、自分のペースで移行"
 
-#: src/Admin/SettingsPage.php:487
+#: src/Admin/SettingsPage.php:494
 msgid ""
 "Require passkeys for the roles you choose, with a grace period, and turn "
 "password login off once everyone is across."
@@ -730,11 +750,11 @@ msgstr ""
 "選んだロールにパスキーを必須化します。猶予期間を置き、全員の移行が済んだらパ"
 "スワードログインを止められます。"
 
-#: src/Admin/SettingsPage.php:490
+#: src/Admin/SettingsPage.php:497
 msgid "Ask again when it looks wrong"
 msgstr "怪しいときだけ、もう一度確認"
 
-#: src/Admin/SettingsPage.php:491
+#: src/Admin/SettingsPage.php:498
 msgid ""
 "Adaptive step-up requests a passkey after a password sign-in from somewhere "
 "unfamiliar."
@@ -742,11 +762,11 @@ msgstr ""
 "見慣れない場所からパスワードでログインされたとき、アダプティブ・ステップアッ"
 "プがパスキーを追加で要求します。"
 
-#: src/Admin/SettingsPage.php:494
+#: src/Admin/SettingsPage.php:501
 msgid "Decide which authenticators you trust"
 msgstr "信頼する認証器を選ぶ"
 
-#: src/Admin/SettingsPage.php:495
+#: src/Admin/SettingsPage.php:502
 msgid ""
 "FIDO Metadata Service checks, AAGUID allow and deny lists, and trusted-"
 "device management."
@@ -754,11 +774,11 @@ msgstr ""
 "FIDO メタデータサービスによる検査、AAGUID の許可・拒否リスト、信頼済み端末の"
 "管理。"
 
-#: src/Admin/SettingsPage.php:498
+#: src/Admin/SettingsPage.php:505
 msgid "Run it across a fleet"
 msgstr "複数サイトをまとめて運用"
 
-#: src/Admin/SettingsPage.php:499
+#: src/Admin/SettingsPage.php:506
 msgid ""
 "Security webhooks, adoption reports, multisite network settings and WP-CLI "
 "commands."
@@ -766,15 +786,15 @@ msgstr ""
 "セキュリティ Webhook、導入状況レポート、マルチサイトのネットワーク設定、WP-"
 "CLI コマンドに対応します。"
 
-#: src/Admin/SettingsPage.php:526
+#: src/Admin/SettingsPage.php:533
 msgid "Rapls Passkey Pro — optional add-on"
 msgstr "Rapls Passkey Pro — 任意の追加プラグイン"
 
-#: src/Admin/SettingsPage.php:527
+#: src/Admin/SettingsPage.php:534
 msgid "Get everyone onto passkeys — without locking anyone out"
 msgstr "誰も締め出さずに、全員をパスキーへ"
 
-#: src/Admin/SettingsPage.php:529
+#: src/Admin/SettingsPage.php:536
 msgid ""
 "Everything on this page is free, and stays free. Pro is for what comes after "
 "the first passkey: moving a whole site across, and keeping a way in when a "
@@ -784,55 +804,55 @@ msgstr ""
 "本を登録したあと — サイト全体を移行させることと、端末を失ったときの入り口を確"
 "保することです。"
 
-#: src/Admin/SettingsPage.php:541
+#: src/Admin/SettingsPage.php:548
 msgid "See what Pro adds"
 msgstr "Pro でできることを見る"
 
-#: src/Admin/SettingsPage.php:543
+#: src/Admin/SettingsPage.php:550
 msgid "One-time purchase, no subscription. 14-day refund."
 msgstr "買い切り、サブスクリプションなし。14日間返金保証。"
 
-#: src/Admin/SettingsPage.php:558
+#: src/Admin/SettingsPage.php:565
 msgid "Adoption"
 msgstr "導入状況"
 
 #. translators: 1: users with a passkey, 2: total users, 3: percentage.
-#: src/Admin/SettingsPage.php:562
+#: src/Admin/SettingsPage.php:569
 msgid "Users with a passkey: %1$d / %2$d (%3$d%%)"
 msgstr "パスキーを登録済みのユーザー: %1$d / %2$d人 (%3$d%%)"
 
 #. translators: %d: total number of registered passkeys.
-#: src/Admin/SettingsPage.php:571
+#: src/Admin/SettingsPage.php:578
 msgid "Total registered passkeys: %d"
 msgstr "登録済みパスキーの総数: %d個"
 
-#: src/Admin/SettingsPage.php:575
+#: src/Admin/SettingsPage.php:582
 msgid "Per-user status is shown in the Passkey column of the Users list."
 msgstr "各ユーザーの登録状況は「ユーザー」一覧の「パスキー」列で確認できます。"
 
 #. translators: %d: number of users without a passkey.
-#: src/Admin/SettingsPage.php:614
+#: src/Admin/SettingsPage.php:621
 msgid "%d user has not enrolled yet."
 msgid_plural "%d users have not enrolled yet."
 msgstr[0] "%d人がまだ登録していません。"
 
-#: src/Admin/SettingsPage.php:624
+#: src/Admin/SettingsPage.php:631
 msgid "Pro can require a passkey by role, with a grace period."
 msgstr "Pro ならロール別に、猶予期間を置いて必須化できます。"
 
-#: src/Admin/SettingsPage.php:633
+#: src/Admin/SettingsPage.php:640
 msgid "Compatibility with security plugins"
 msgstr "セキュリティプラグインとの互換"
 
-#: src/Admin/SettingsPage.php:635
+#: src/Admin/SettingsPage.php:642
 msgid "No known login-security plugins were detected."
 msgstr "既知のログイン系セキュリティプラグインは検出されませんでした。"
 
-#: src/Admin/SettingsPage.php:638
+#: src/Admin/SettingsPage.php:645
 msgid "The following plugins were detected:"
 msgstr "次のプラグインを検出しました:"
 
-#: src/Admin/SettingsPage.php:639
+#: src/Admin/SettingsPage.php:646
 msgid ""
 "Rapls Passkey uses only the standard login hooks and fires wp_login on a "
 "successful sign-in, so it coexists with these. If the login screen shows a "
@@ -844,23 +864,23 @@ msgstr ""
 "は、どちらか一方を無効にしてください (本プラグインの reCAPTCHA は上記設定で無"
 "効化できます)。"
 
-#: src/Admin/SettingsPage.php:646
+#: src/Admin/SettingsPage.php:653
 msgid "Recent events"
 msgstr "最近のイベント"
 
-#: src/Admin/SettingsPage.php:649
+#: src/Admin/SettingsPage.php:656
 msgid "No events have been recorded."
 msgstr "記録されたイベントはありません。"
 
-#: src/Admin/SettingsPage.php:657
+#: src/Admin/SettingsPage.php:664
 msgid "Export CSV"
 msgstr "CSV エクスポート"
 
-#: src/Admin/SettingsPage.php:661
+#: src/Admin/SettingsPage.php:668
 msgid "Users"
 msgstr "ユーザー"
 
-#: src/Admin/SettingsPage.php:77
+#: src/Admin/SettingsPage.php:83
 msgid "Go Pro"
 msgstr "Pro を見る"
 
@@ -908,7 +928,7 @@ msgstr ""
 "HTTPS でない場合ブラウザーは WebAuthn を拒否します。このサイトが HTTPS で配信"
 "されるまで、パスキーの登録も利用もできません。"
 
-#: src/Admin/SetupWizard.php:176 src/Admin/SiteHealth.php:63
+#: src/Admin/SetupWizard.php:176 src/Admin/SiteHealth.php:68
 msgid "WebAuthn library"
 msgstr "WebAuthn ライブラリ"
 
@@ -948,9 +968,9 @@ msgstr "セキュリティプラグイン"
 msgid ""
 "Detected and coexisted with: this plugin adds no CSP header and uses only "
 "standard login hooks. If one of these restricts the REST API to logged-in "
-"users, passkey sign-in needs \"Passkey login when REST is restricted\" turned "
-"on in the REST API section of the Rapls Passkey settings. It is off by "
-"default."
+"users, passkey sign-in needs \"Passkey login when REST is restricted\" "
+"turned on in the REST API section of the Rapls Passkey settings. It is off "
+"by default."
 msgstr ""
 "検出し、共存しています。本プラグインは CSP ヘッダーを追加せず、標準のログイン"
 "フックのみを使います。これらのプラグインが REST API をログイン済みユーザーに"
@@ -1019,27 +1039,31 @@ msgstr "セットアップを完了"
 msgid "Rapls Passkey setup"
 msgstr "Rapls Passkey セットアップ"
 
-#: src/Admin/SiteHealth.php:100 src/Admin/SiteHealth.php:132
+#: src/Admin/SiteHealth.php:105 src/Admin/SiteHealth.php:141
 msgid "Rapls Passkey: HTTPS"
 msgstr "Rapls Passkey: HTTPS"
 
-#: src/Admin/SiteHealth.php:104 src/Admin/SiteHealth.php:146
+#: src/Admin/SiteHealth.php:109 src/Admin/SiteHealth.php:155
 msgid "Rapls Passkey: WebAuthn library"
 msgstr "Rapls Passkey: WebAuthn ライブラリ"
 
-#: src/Admin/SiteHealth.php:108 src/Admin/SiteHealth.php:160
+#: src/Admin/SiteHealth.php:113 src/Admin/SiteHealth.php:169
 msgid "Rapls Passkey: Database"
 msgstr "Rapls Passkey: データベース"
 
-#: src/Admin/SiteHealth.php:112 src/Admin/SiteHealth.php:187
+#: src/Admin/SiteHealth.php:117 src/Admin/SiteHealth.php:196
 msgid "Rapls Passkey: RP ID"
 msgstr "Rapls Passkey: RP ID"
 
-#: src/Admin/SiteHealth.php:129
+#: src/Admin/SiteHealth.php:121 src/Admin/SiteHealth.php:225
+msgid "Rapls Passkey: Object cache"
+msgstr "Rapls Passkey: オブジェクトキャッシュ"
+
+#: src/Admin/SiteHealth.php:138
 msgid "The site is served over a secure context (HTTPS)."
 msgstr "サイトは安全なコンテキスト (HTTPS) で配信されています。"
 
-#: src/Admin/SiteHealth.php:130
+#: src/Admin/SiteHealth.php:139
 msgid ""
 "Passkeys require HTTPS (a secure context). Install an SSL certificate and "
 "serve the site over HTTPS (except on localhost)."
@@ -1047,11 +1071,11 @@ msgstr ""
 "パスキーには HTTPS (安全なコンテキスト) が必要です。SSL 証明書を導入し、サイ"
 "トを HTTPS で配信してください (localhost を除く)。"
 
-#: src/Admin/SiteHealth.php:143
+#: src/Admin/SiteHealth.php:152
 msgid "The WebAuthn library is loaded."
 msgstr "WebAuthn ライブラリが読み込まれています。"
 
-#: src/Admin/SiteHealth.php:144
+#: src/Admin/SiteHealth.php:153
 msgid ""
 "The WebAuthn library was not found. Run `composer install` to install "
 "dependencies. Passkey authentication is disabled."
@@ -1059,11 +1083,11 @@ msgstr ""
 "WebAuthn ライブラリが見つかりません。`composer install` を実行して依存関係を"
 "導入してください。パスキー認証は無効になっています。"
 
-#: src/Admin/SiteHealth.php:157
+#: src/Admin/SiteHealth.php:166
 msgid "The credential and audit-log tables exist."
 msgstr "認証情報・監査ログのテーブルが存在します。"
 
-#: src/Admin/SiteHealth.php:158
+#: src/Admin/SiteHealth.php:167
 msgid ""
 "The plugin database tables were not found. Deactivate and reactivate the "
 "plugin to create them."
@@ -1071,12 +1095,12 @@ msgstr ""
 "プラグインのデータベーステーブルが見つかりません。プラグインを一度無効化して"
 "から再度有効化すると作成されます。"
 
-#: src/Admin/SiteHealth.php:173
+#: src/Admin/SiteHealth.php:182
 msgid "No known login-security plugins are detected."
 msgstr "既知のログイン系セキュリティプラグインは検出されていません。"
 
 #. translators: %s: comma-separated plugin names.
-#: src/Admin/SiteHealth.php:176
+#: src/Admin/SiteHealth.php:185
 msgid ""
 "Detected security plugins: %s. If one of them restricts the REST API to "
 "logged-in users and passkey sign-in stops working, turn on \"Passkey login "
@@ -1089,7 +1113,7 @@ msgstr ""
 "キーログイン」を有効にしてください。既定はオフです。"
 
 #. translators: 1: RP ID, 2: site host.
-#: src/Admin/SiteHealth.php:182
+#: src/Admin/SiteHealth.php:191
 msgid ""
 "The current RP ID is %1$s and the site host is %2$s. The RP ID determines "
 "the scope of passkeys (changeable via the rapls_passkey_rp_id filter)."
@@ -1097,55 +1121,96 @@ msgstr ""
 "現在の RP ID は「%1$s」、サイトのホストは「%2$s」です。RP ID はパスキーの有効"
 "範囲を決めます (rapls_passkey_rp_id フィルターで変更可)。"
 
-#: src/Admin/SiteHealth.php:238
+#: src/Admin/SiteHealth.php:233
+msgid ""
+"No persistent object cache is installed, so nothing sits between one request "
+"and the next."
+msgstr ""
+"永続オブジェクトキャッシュは導入されていないため、リクエストとリクエストの間"
+"に挟まるものはありません。"
+
+#: src/Admin/SiteHealth.php:251
+msgid ""
+"A persistent object cache is installed. Reload this page once to confirm "
+"that it carries values between requests."
+msgstr ""
+"永続オブジェクトキャッシュが導入されています。リクエストをまたいで値が保持さ"
+"れるかを確認するため、このページを一度再読み込みしてください。"
+
+#: src/Admin/SiteHealth.php:260
+msgid ""
+"The object cache carries values between requests, which is what WordPress "
+"expects of it."
+msgstr ""
+"オブジェクトキャッシュはリクエストをまたいで値を保持しています。WordPress が"
+"前提としている動作です。"
+
+#: src/Admin/SiteHealth.php:268
+msgid ""
+"The object cache did not return a value written by an earlier request. "
+"Anything that spans two requests — signing in, a two-factor challenge, a "
+"form token — can then fail at random. Common causes are an APCu cache too "
+"small for the site (entries are evicted), and more than one PHP-FPM instance "
+"or server, which do not share one APCu segment. Check the cache size and hit "
+"rate, or remove wp-content/object-cache.php."
+msgstr ""
+"オブジェクトキャッシュが、以前のリクエストで書き込んだ値を返しませんでした。"
+"ログイン、2要素認証のチャレンジ、フォームのトークンなど、2つのリクエストにま"
+"たがる処理がランダムに失敗することがあります。よくある原因は、サイトに対して "
+"APCu の容量が小さくエントリが追い出されていること、および PHP-FPM のインスタ"
+"ンスやサーバーが複数あり、1つの APCu 領域を共有していないことです。キャッシュ"
+"の容量とヒット率を確認するか、wp-content/object-cache.php を削除してくださ"
+"い。"
+
+#: src/Admin/SiteHealth.php:316
 msgid "Security"
 msgstr "セキュリティ"
 
-#: src/Admin/SiteHealth.php:47
+#: src/Admin/SiteHealth.php:52
 msgid "Yes"
 msgstr "はい"
 
-#: src/Admin/SiteHealth.php:48
+#: src/Admin/SiteHealth.php:53
 msgid "No"
 msgstr "いいえ"
 
-#: src/Admin/SiteHealth.php:54
+#: src/Admin/SiteHealth.php:59
 msgid "Version"
 msgstr "バージョン"
 
-#: src/Admin/SiteHealth.php:58
+#: src/Admin/SiteHealth.php:63
 msgid "HTTPS / secure context"
 msgstr "HTTPS / セキュアコンテキスト"
 
-#: src/Admin/SiteHealth.php:64
+#: src/Admin/SiteHealth.php:69
 msgid "Loaded"
 msgstr "読み込み済み"
 
-#: src/Admin/SiteHealth.php:64
+#: src/Admin/SiteHealth.php:69
 msgid "Not found"
 msgstr "未検出"
 
-#: src/Admin/SiteHealth.php:68
+#: src/Admin/SiteHealth.php:73
 msgid "Database tables"
 msgstr "データベーステーブル"
 
-#: src/Admin/SiteHealth.php:69
+#: src/Admin/SiteHealth.php:74
 msgid "Present"
 msgstr "存在します"
 
-#: src/Admin/SiteHealth.php:69
+#: src/Admin/SiteHealth.php:74
 msgid "Not created"
 msgstr "未作成"
 
-#: src/Admin/SiteHealth.php:77
+#: src/Admin/SiteHealth.php:82
 msgid "Total registered passkeys"
 msgstr "登録済みパスキー総数"
 
-#: src/Admin/SiteHealth.php:81
+#: src/Admin/SiteHealth.php:86
 msgid "Detected security plugins"
 msgstr "検出したセキュリティプラグイン"
 
-#: src/Admin/SiteHealth.php:82
+#: src/Admin/SiteHealth.php:87
 msgid "None"
 msgstr "なし"
 
@@ -1168,29 +1233,45 @@ msgid "The operation was cancelled or timed out. Please try again."
 msgstr ""
 "操作がキャンセルされたか、時間切れになりました。もう一度お試しください。"
 
-#: src/Frontend/Shortcodes.php:128 src/Integrations/LoginForms.php:111
-#: src/Integrations/WooCommerce.php:63 src/Login/LoginForm.php:74
+#: src/Frontend/Shortcodes.php:102 src/Login/LoginForm.php:74
+msgid "Another sign-in attempt is still running. Wait a moment and try again."
+msgstr ""
+"別のログイン処理がまだ実行中です。少し待ってからもう一度お試しください。"
+
+#: src/Frontend/Shortcodes.php:103 src/Login/LoginForm.php:75
+msgid "Could not reach the site. Check your connection and try again."
+msgstr ""
+"サイトに接続できませんでした。通信状況を確認してもう一度お試しください。"
+
+#: src/Frontend/Shortcodes.php:104 src/Login/LoginForm.php:76
+msgid "Passkeys need a secure (HTTPS) connection on this site's own address."
+msgstr ""
+"パスキーを使うには、このサイト自身のアドレスへの安全な接続 (HTTPS) が必要で"
+"す。"
+
+#: src/Frontend/Shortcodes.php:131 src/Integrations/LoginForms.php:112
+#: src/Integrations/WooCommerce.php:63 src/Login/LoginForm.php:102
 msgid "Sign in with a passkey"
 msgstr "パスキーでログイン"
 
-#: src/Frontend/Shortcodes.php:135
+#: src/Frontend/Shortcodes.php:138
 msgid "You are already signed in."
 msgstr "すでにログインしています。"
 
-#: src/Frontend/Shortcodes.php:146
+#: src/Frontend/Shortcodes.php:149
 msgid "Username or email address"
 msgstr "ユーザー名またはメールアドレス"
 
-#: src/Frontend/Shortcodes.php:169
+#: src/Frontend/Shortcodes.php:172
 msgid "Please sign in to manage your passkeys."
 msgstr "パスキーを管理するにはログインしてください。"
 
-#: src/Frontend/Shortcodes.php:95 src/Login/LoginForm.php:57
+#: src/Frontend/Shortcodes.php:95 src/Login/LoginForm.php:70
 msgid "Authenticating..."
 msgstr "認証しています…"
 
-#: src/Frontend/Shortcodes.php:96 src/Login/LoginForm.php:58
-#: src/Rest/Endpoints.php:1010
+#: src/Frontend/Shortcodes.php:96 src/Login/LoginForm.php:71
+#: src/Rest/Endpoints.php:1036
 msgid "Passkey authentication failed."
 msgstr "パスキーでの認証に失敗しました。"
 
@@ -1209,20 +1290,20 @@ msgstr ""
 msgid "Or sign in with a password"
 msgstr "またはパスワードでログイン"
 
-#: src/Login/LoginForm.php:60
+#: src/Login/LoginForm.php:73
 msgid "Authentication was cancelled or timed out. Please try again."
 msgstr ""
 "認証がキャンセルされたか、時間切れになりました。もう一度お試しください。"
 
-#: src/Login/LoginForm.php:61
+#: src/Login/LoginForm.php:77
 msgid "Please enter your username or email address."
 msgstr "ユーザー名またはメールアドレスを入力してください。"
 
-#: src/Login/Recaptcha.php:109
+#: src/Login/Recaptcha.php:124
 msgid "reCAPTCHA could not be verified. Reload the page and try again."
 msgstr "reCAPTCHA の確認に失敗しました。ページを再読み込みしてお試しください。"
 
-#: src/Login/Recaptcha.php:112
+#: src/Login/Recaptcha.php:127
 msgid "reCAPTCHA verification failed."
 msgstr "reCAPTCHA の検証に失敗しました。"
 
@@ -1312,7 +1393,7 @@ msgstr ""
 msgid "Invalid request."
 msgstr "不正なリクエストです。"
 
-#: src/Rest/Endpoints.php:181 src/Rest/Endpoints.php:1098
+#: src/Rest/Endpoints.php:181 src/Rest/Endpoints.php:1124
 msgid "Too many attempts. Please try again later."
 msgstr "試行回数が多すぎます。しばらくしてからお試しください。"
 
@@ -1324,34 +1405,34 @@ msgstr "このパスキーはすでに登録されています。"
 msgid "Sign-in is temporarily unavailable. Please try again."
 msgstr "現在サインインをご利用いただけません。もう一度お試しください。"
 
-#: src/Rest/Endpoints.php:677
+#: src/Rest/Endpoints.php:683
 msgid "Registering a passkey for another user is not enabled on this site."
 msgstr "このサイトでは、他のユーザーのパスキー登録は有効になっていません。"
 
-#: src/Rest/Endpoints.php:685
+#: src/Rest/Endpoints.php:691
 msgid "You do not have permission to register a passkey for that user."
 msgstr "そのユーザーのパスキーを登録する権限がありません。"
 
-#: src/Rest/Endpoints.php:694
+#: src/Rest/Endpoints.php:700
 msgid "That user does not exist."
 msgstr "そのユーザーは存在しません。"
 
-#: src/Rest/Endpoints.php:743 src/Rest/Endpoints.php:755
+#: src/Rest/Endpoints.php:749 src/Rest/Endpoints.php:761
 msgid "You do not have permission to rename this passkey."
 msgstr "このパスキーの名前を変更する権限がありません。"
 
-#: src/Rest/Endpoints.php:838
+#: src/Rest/Endpoints.php:844
 msgid "You do not have permission to delete this passkey."
 msgstr "このパスキーを削除する権限がありません。"
 
-#: src/Rest/Endpoints.php:863 src/Rest/Endpoints.php:895
-#: src/Rest/Endpoints.php:904 src/Rest/Endpoints.php:917
-#: src/Rest/Endpoints.php:926
+#: src/Rest/Endpoints.php:869 src/Rest/Endpoints.php:901
+#: src/Rest/Endpoints.php:910 src/Rest/Endpoints.php:923
+#: src/Rest/Endpoints.php:932
 msgid "Failed to save the passkey."
 msgstr "パスキーの保存に失敗しました。"
 
 #. translators: %d: maximum number of passkeys.
-#: src/Rest/Endpoints.php:958
+#: src/Rest/Endpoints.php:964
 msgid ""
 "You can register at most %d passkeys. Remove an unused passkey before "
 "registering a new one."
@@ -1491,67 +1572,6 @@ msgstr "パスキーとは ?"
 #: src/Support/Help.php:58
 msgid "Learn more"
 msgstr "詳しく"
-
-#: src/Frontend/Shortcodes.php src/Login/LoginForm.php
-msgid "Another sign-in attempt is still running. Wait a moment and try again."
-msgstr ""
-"別のログイン処理がまだ実行中です。少し待ってからもう一度お試しください。"
-
-#: src/Frontend/Shortcodes.php src/Login/LoginForm.php
-msgid "Could not reach the site. Check your connection and try again."
-msgstr ""
-"サイトに接続できませんでした。通信状況を確認してもう一度お試しください。"
-
-#: src/Frontend/Shortcodes.php src/Login/LoginForm.php
-msgid "Passkeys need a secure (HTTPS) connection on this site's own address."
-msgstr ""
-"パスキーを使うには、このサイト自身のアドレスへの安全な接続 (HTTPS) が必要で"
-"す。"
-
-#: src/Admin/SiteHealth.php
-msgid "Rapls Passkey: Object cache"
-msgstr "Rapls Passkey: オブジェクトキャッシュ"
-
-#: src/Admin/SiteHealth.php
-msgid ""
-"No persistent object cache is installed, so nothing sits between one request "
-"and the next."
-msgstr ""
-"永続オブジェクトキャッシュは導入されていないため、リクエストとリクエストの間"
-"に挟まるものはありません。"
-
-#: src/Admin/SiteHealth.php
-msgid ""
-"A persistent object cache is installed. Reload this page once to confirm "
-"that it carries values between requests."
-msgstr ""
-"永続オブジェクトキャッシュが導入されています。リクエストをまたいで値が保持さ"
-"れるかを確認するため、このページを一度再読み込みしてください。"
-
-#: src/Admin/SiteHealth.php
-msgid ""
-"The object cache carries values between requests, which is what WordPress "
-"expects of it."
-msgstr ""
-"オブジェクトキャッシュはリクエストをまたいで値を保持しています。WordPress が"
-"前提としている動作です。"
-
-#: src/Admin/SiteHealth.php
-msgid ""
-"The object cache did not return a value written by an earlier request. "
-"Anything that spans two requests — signing in, a two-factor challenge, a "
-"form token — can then fail at random. Common causes are an APCu cache too "
-"small for the site (entries are evicted), and more than one PHP-FPM instance "
-"or server, which do not share one APCu segment. Check the cache size and hit "
-"rate, or remove wp-content/object-cache.php."
-msgstr ""
-"オブジェクトキャッシュが、以前のリクエストで書き込んだ値を返しませんでした。"
-"ログイン、2要素認証のチャレンジ、フォームのトークンなど、2つのリクエストにま"
-"たがる処理がランダムに失敗することがあります。よくある原因は、サイトに対して "
-"APCu の容量が小さくエントリが追い出されていること、および PHP-FPM のインスタ"
-"ンスやサーバーが複数あり、1つの APCu 領域を共有していないことです。キャッシュ"
-"の容量とヒット率を確認するか、wp-content/object-cache.php を削除してくださ"
-"い。"
 
 #~ msgid "Rapls Passkey Pro"
 #~ msgstr "Rapls Passkey Pro"

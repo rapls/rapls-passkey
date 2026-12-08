@@ -12,6 +12,7 @@ use RaplsPasskey\Credentials\CredentialRepository;
 use RaplsPasskey\Security\SecondFactor;
 use RaplsPasskey\Support\Compat;
 use RaplsPasskey\Support\Settings;
+use RaplsPasskey\Support\Utm;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -27,10 +28,15 @@ final class SettingsPage {
 	/** admin-post action for "reset to defaults". */
 	private const RESET_ACTION = 'rapls_passkey_reset_settings';
 
+	/** The Pro launch-pricing notice drawn at the bottom of this screen. */
+	private ?LaunchNotice $launch = null;
+
 	/**
 	 * Hook the admin menu and settings registration.
 	 */
 	public function register(): void {
+		$this->launch = new LaunchNotice( new ReviewPrompt( new CredentialRepository() ) );
+		$this->launch->register();
 		add_action( 'admin_menu', array( $this, 'add_page' ) );
 		add_action( 'admin_init', array( $this, 'register_settings' ) );
 		add_action( 'admin_post_' . self::RESET_ACTION, array( $this, 'handle_reset' ) );
@@ -69,7 +75,7 @@ final class SettingsPage {
 		}
 
 		/** Filter: the "learn more" URL for Rapls Passkey Pro. */
-		$url = (string) apply_filters( 'rapls_passkey/pro_url', 'https://raplsworks.com/rapls-passkey-pro/' );
+		$url = (string) apply_filters( 'rapls_passkey/pro_url', Utm::url( 'https://raplsworks.com/rapls-passkey-pro/', 'plugin-row' ) );
 
 		$links[] = sprintf(
 			'<a href="%s" target="_blank" rel="noopener noreferrer" style="color:#2271b1;font-weight:600">%s</a>',
@@ -437,6 +443,7 @@ final class SettingsPage {
 
 			<?php $this->render_compat(); ?>
 			<?php $this->render_audit(); ?>
+			<?php $this->launch?->render(); ?>
 
 			</div><?php // #post-body-content ?>
 
@@ -468,7 +475,7 @@ final class SettingsPage {
 		}
 
 		/** Filter: the "learn more" URL for Rapls Passkey Pro. */
-		$url = (string) apply_filters( 'rapls_passkey/pro_url', 'https://raplsworks.com/rapls-passkey-pro/' );
+		$url = (string) apply_filters( 'rapls_passkey/pro_url', Utm::url( 'https://raplsworks.com/rapls-passkey-pro/', 'settings', 'pro-card' ) );
 
 		// Paired lead-in and detail. A reader scanning only the bold half should
 		// still come away knowing what Pro is for; the plain half is there for
@@ -604,7 +611,7 @@ final class SettingsPage {
 		}
 
 		/** Filter: the "learn more" URL for Rapls Passkey Pro. */
-		$url = (string) apply_filters( 'rapls_passkey/pro_url', 'https://raplsworks.com/rapls-passkey-pro/' );
+		$url = (string) apply_filters( 'rapls_passkey/pro_url', Utm::url( 'https://raplsworks.com/rapls-passkey-pro/', 'settings', 'adoption-hint' ) );
 
 		printf(
 			'<p class="description">%s <a href="%s" target="_blank" rel="noopener noreferrer">%s</a></p>',

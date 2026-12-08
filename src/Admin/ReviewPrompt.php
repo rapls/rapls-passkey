@@ -176,6 +176,18 @@ final class ReviewPrompt {
 	 * @return bool
 	 */
 	private function should_ask(): bool {
+		// Screen first: is_due() counts passkeys, which should not run on every admin page.
+		return $this->on_own_screen() && $this->is_due();
+	}
+
+	/**
+	 * Every condition except the screen: the request is due and would be shown
+	 * on this plugin's own screens. Public so other notices on those screens
+	 * (the Pro launch notice) can stand back while it is.
+	 *
+	 * @return bool
+	 */
+	public function is_due(): bool {
 		/**
 		 * Filter whether the review request may be shown at all. Return false to
 		 * switch it off for good — for a site owner who does not want it, or for
@@ -191,11 +203,8 @@ final class ReviewPrompt {
 			return false;
 		}
 
-		// Only someone who could act on it, and only on this plugin's screens.
+		// Only someone who could act on it (the screen is checked by should_ask()).
 		if ( ! current_user_can( 'manage_options' ) ) {
-			return false;
-		}
-		if ( ! $this->on_own_screen() ) {
 			return false;
 		}
 

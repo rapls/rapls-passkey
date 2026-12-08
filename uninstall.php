@@ -64,7 +64,7 @@ function rapls_passkey_uninstall_site(): void {
 }
 
 // Remove per-user meta this plugin stored, for every user (global, not per-site).
-foreach ( array( 'rapls_passkey_user_handle', 'rapls_pk_seen_devices', 'rapls_pk_upgrade_seen' ) as $rapls_passkey_meta_key ) {
+foreach ( array( 'rapls_passkey_user_handle', 'rapls_pk_seen_devices', 'rapls_pk_upgrade_seen', 'rapls_passkey_promo_launch26_dismissed' ) as $rapls_passkey_meta_key ) {
 	delete_metadata( 'user', 0, $rapls_passkey_meta_key, '', true );
 }
 
